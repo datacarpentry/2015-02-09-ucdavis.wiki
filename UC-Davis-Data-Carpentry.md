@@ -3,7 +3,7 @@
 ###Location: Scripps Library Instruction Room (2nd floor)
 ###Time: 9:00am - 4:30pm
 
-Instructors and helpers will be available starting at 8:30am both days to help with any installation issues. Please bring your own laptop and power cord, and plan to come early if you do not have all the required software (R, RStudio, and a command-line shell) installed. 
+Instructors and helpers will be available starting at **8:30am** both days to help with any installation issues. Please bring your own laptop and power cord, and plan to come early if you do not have all the required software (R, RStudio, and a command-line shell) installed. 
 
 **[Required Software & Installation Instructions](#software)** <br>
 If you'd like help getting software getting installed and setup, our instructors will be at the Davis R Users' Group drop-in hours today (Friday) from 10-12 in Wickson Hall room 2124
