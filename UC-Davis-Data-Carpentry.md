@@ -1,7 +1,9 @@
 # UC Davis Data Carpentry Workshop
 ### February 9-10th, 2015 
-###Location: Shields Library Instruction Room (2nd floor) [map](http://www.lib.ucdavis.edu/dept/instruc/about/maps.php?map=lir)
+###Location: Shields Library Instruction Room (2nd floor) 
 ###Time: 9:00am - 4:30pm
+
+[Map of room location in the library](http://www.lib.ucdavis.edu/dept/instruc/about/maps.php?map=lir)
 
 Instructors and helpers will be available starting at **8:30am** both days to help with any installation issues. Please bring your own laptop and power cord, and plan to come early if you do not have all the required software (R, RStudio, and a command-line shell) installed. 
 
@@ -77,7 +79,6 @@ Download and install R from CRAN using the Mac installer.<br>
 **RStudio** <br>
 Download and install the Mac version of the RStudio Desktop. This provides an nice interface to working with R. <br>
 http://www.rstudio.com/products/rstudio/download/
-
 
 
 
