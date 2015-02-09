@@ -3,7 +3,7 @@
 ###Location: [Shields Library Instruction Room - 2nd floor](http://www.lib.ucdavis.edu/dept/instruc/about/maps.php?map=lir)
 ###Time: 9:00am - 4:30pm
 
-Etherpad: [https://github.com/datacarpentry/2015-02-09-ucdavis/wiki/UC-Davis-Data-Carpentry](https://github.com/datacarpentry/2015-02-09-ucdavis/wiki/UC-Davis-Data-Carpentry)
+Etherpad: [https://datacarpentry.etherpad.mozilla.org/38](https://datacarpentry.etherpad.mozilla.org/38)
 
 Instructors and helpers will be available starting at **8:30am** both days to help with any installation issues. Please bring your own laptop and power cord, and plan to come early if you do not have all the required software (R, RStudio, and a command-line shell) installed. 
 
@@ -79,7 +79,6 @@ Download and install R from CRAN using the Mac installer.<br>
 **RStudio** <br>
 Download and install the Mac version of the RStudio Desktop. This provides an nice interface to working with R. <br>
 http://www.rstudio.com/products/rstudio/download/
-
 
 
 
